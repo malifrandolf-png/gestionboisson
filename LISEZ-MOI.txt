@@ -1,0 +1,23 @@
+GESTION BOISSONS — GUIDE RAPIDE
+
+FICHIERS
+- index.html : application
+- manifest.json : configuration d'installation PWA
+- sw.js : fonctionnement hors ligne
+- icon-192.png et icon-512.png : icônes
+
+DEMARRAGE
+1. Décompressez le dossier.
+2. Hébergez le contenu sur un service HTTPS (par exemple Netlify).
+3. Ouvrez l'adresse du site avec Chrome sur Android.
+4. À la première ouverture, créez le mot de passe administrateur.
+5. Dans Chrome, menu ⋮ > Installer l'application / Ajouter à l'écran d'accueil.
+
+IMPORTANT
+- Les données sont locales au navigateur de ce téléphone via IndexedDB.
+- N'effacez pas les données du site dans Chrome.
+- Faites régulièrement une sauvegarde depuis Menu > Paramètres.
+- Le service worker/PWA nécessite une adresse HTTPS ou localhost.
+- Le mot de passe protège l'interface mais n'est pas un chiffrement complet de la base locale.
+- Cette première version comprend produits, caisse, stock, dépenses, rapports, fournisseurs/clients, sauvegarde et restauration.
+- Les paiements Mobile Money sont enregistrés comme mode de paiement ; aucun encaissement automatique n'est connecté à MTN ou Orange.
